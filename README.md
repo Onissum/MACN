@@ -8,6 +8,12 @@ MACN is an experimental project exploring distributed computing across everyday 
 
 Its goal is to enable PCs, smartphones, and tablets to collaborate in executing computationally intensive tasks such as AI workloads, rendering, video encoding, scientific simulations, and large-scale data processing.
 
+## Field test · 24 December 2026
+
+**Two PCs and three smartphones** shared a 500-million-sample Monte Carlo calculation over a local network. Adding the third phone cut completion time in **4 of 4 paired comparisons**, with a **15.34% median reduction**. All 16 measured jobs returned identical results.
+
+The [tested alpha](https://github.com/Onissum/MACN/tree/f230c3afce665569a90ee1c362db6b81d76e3dfd/alpha) used one Web Worker per browser and a Node.js coordinator over Socket.IO/WebSocket. The [field report](docs/2026-12-24-lan-benchmark.md) includes paired timings, device contributions, a separate task recovery incident and the limits of this single-session result.
+
 ## Core Idea
 
 The device requesting computing power becomes the **Job Coordinator**.
